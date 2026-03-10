@@ -1,0 +1,146 @@
+local Players = game:GetService("Players")
+local PlayerGui = Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local GUI = {}
+
+GUI.ScreenGui = Instance.new("ScreenGui", PlayerGui)
+GUI.ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+-- TS Badge (top button)
+GUI.TSFrame = Instance.new("Frame", GUI.ScreenGui)
+GUI.TSFrame.BorderSizePixel = 0
+GUI.TSFrame.BackgroundColor3 = Color3.fromRGB(28, 28, 28)
+GUI.TSFrame.Size = UDim2.new(0, 44, 0, 42)
+GUI.TSFrame.Position = UDim2.new(0, 348, 0, -2)
+
+GUI.TSCorner = Instance.new("UICorner", GUI.TSFrame)
+GUI.TSCorner.CornerRadius = UDim.new(0, 67)
+
+GUI.TSLabel = Instance.new("TextLabel", GUI.TSFrame)
+GUI.TSLabel.BorderSizePixel = 0
+GUI.TSLabel.TextSize = 29
+GUI.TSLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+GUI.TSLabel.FontFace = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+GUI.TSLabel.TextColor3 = Color3.fromRGB(131, 203, 255)
+GUI.TSLabel.BackgroundTransparency = 1
+GUI.TSLabel.Size = UDim2.new(0, 46, 0, 46)
+GUI.TSLabel.Text = "TS"
+GUI.TSLabel.Position = UDim2.new(0, -2, 0, -2)
+
+GUI.TSStroke = Instance.new("UIStroke", GUI.TSFrame)
+GUI.TSStroke.Thickness = 1.8
+GUI.TSStroke.Color = Color3.fromRGB(2, 138, 255)
+
+GUI.TSButton = Instance.new("TextButton", GUI.TSFrame)
+GUI.TSButton.Size = UDim2.new(1, 0, 1, 0)
+GUI.TSButton.BackgroundTransparency = 1
+GUI.TSButton.Text = ""
+GUI.TSButton.ZIndex = 2
+
+-- Main panel
+GUI.MainFrame = Instance.new("Frame", GUI.ScreenGui)
+GUI.MainFrame.Name = "Frame2"
+GUI.MainFrame.BorderSizePixel = 0
+GUI.MainFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+GUI.MainFrame.Size = UDim2.new(0, 274, 0, 164)
+GUI.MainFrame.Position = UDim2.new(0, 238, 0, 54)
+
+GUI.MainCorner = Instance.new("UICorner", GUI.MainFrame)
+
+GUI.MainStroke = Instance.new("UIStroke", GUI.MainFrame)
+GUI.MainStroke.Thickness = 1.8
+GUI.MainStroke.Color = Color3.fromRGB(0, 164, 255)
+
+GUI.TitleLabel = Instance.new("TextLabel", GUI.MainFrame)
+GUI.TitleLabel.BorderSizePixel = 0
+GUI.TitleLabel.TextSize = 30
+GUI.TitleLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+GUI.TitleLabel.FontFace = Font.new("rbxasset://fonts/families/ComicNeueAngular.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+GUI.TitleLabel.TextColor3 = Color3.fromRGB(0, 0, 0)
+GUI.TitleLabel.BackgroundTransparency = 1
+GUI.TitleLabel.Size = UDim2.new(0, 292, 0, 50)
+GUI.TitleLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+GUI.TitleLabel.Text = "Trade Scam Script"
+GUI.TitleLabel.Position = UDim2.new(0, -10, 0, -2)
+
+GUI.Divider = Instance.new("Frame", GUI.MainFrame)
+GUI.Divider.BorderSizePixel = 0
+GUI.Divider.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+GUI.Divider.Size = UDim2.new(0, 256, 0, 6)
+GUI.Divider.Position = UDim2.new(0, 10, 0, 46)
+
+GUI.DividerStroke = Instance.new("UIStroke", GUI.Divider)
+GUI.DividerStroke.Thickness = 1.9
+
+GUI.DividerCorner = Instance.new("UICorner", GUI.Divider)
+
+-- Freeze Trade toggle button
+GUI.FreezeBtn = Instance.new("TextButton", GUI.MainFrame)
+GUI.FreezeBtn.Name = "FreezeBtn"
+GUI.FreezeBtn.BorderSizePixel = 0
+GUI.FreezeBtn.BackgroundColor3 = Color3.fromRGB(110, 0, 0)
+GUI.FreezeBtn.Size = UDim2.new(0, 260, 0, 40)
+GUI.FreezeBtn.Position = UDim2.new(0, 6, 0, 66)
+GUI.FreezeBtn.FontFace = Font.new("rbxasset://fonts/families/ComicNeueAngular.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+GUI.FreezeBtn.TextSize = 29
+GUI.FreezeBtn.TextColor3 = Color3.fromRGB(0, 170, 255)
+GUI.FreezeBtn.Text = "Freeze Trade 🥶: OFF"
+GUI.FreezeBtn.AutoButtonColor = false
+
+GUI.FreezeBtnCorner = Instance.new("UICorner", GUI.FreezeBtn)
+
+GUI.FreezeBtnStroke = Instance.new("UIStroke", GUI.FreezeBtn)
+GUI.FreezeBtnStroke.Thickness = 1.8
+GUI.FreezeBtnStroke.Color = Color3.fromRGB(0, 113, 255)
+
+-- Instant Accept toggle button
+GUI.InstantBtn = Instance.new("TextButton", GUI.MainFrame)
+GUI.InstantBtn.Name = "InstantBtn"
+GUI.InstantBtn.BorderSizePixel = 0
+GUI.InstantBtn.BackgroundColor3 = Color3.fromRGB(115, 255, 102)
+GUI.InstantBtn.Size = UDim2.new(0, 260, 0, 40)
+GUI.InstantBtn.Position = UDim2.new(0, 6, 0, 114)
+GUI.InstantBtn.FontFace = Font.new("rbxasset://fonts/families/ComicNeueAngular.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+GUI.InstantBtn.TextSize = 28
+GUI.InstantBtn.TextColor3 = Color3.fromRGB(0, 170, 255)
+GUI.InstantBtn.Text = "Instant Accept 🔥: OFF"
+GUI.InstantBtn.AutoButtonColor = false
+
+GUI.InstantBtnCorner = Instance.new("UICorner", GUI.InstantBtn)
+
+GUI.InstantBtnStroke = Instance.new("UIStroke", GUI.InstantBtn)
+GUI.InstantBtnStroke.Thickness = 1.8
+GUI.InstantBtnStroke.Color = Color3.fromRGB(0, 113, 255)
+
+-- TS button hides/shows main panel
+GUI.TSButton.MouseButton1Click:Connect(function()
+	GUI.MainFrame.Visible = not GUI.MainFrame.Visible
+end)
+
+-- Toggle logic
+local freezeEnabled = false
+local instantEnabled = false
+
+GUI.FreezeBtn.MouseButton1Click:Connect(function()
+	freezeEnabled = not freezeEnabled
+	if freezeEnabled then
+		GUI.FreezeBtn.Text = "Freeze Trade 🥶: ON"
+		GUI.FreezeBtn.BackgroundColor3 = Color3.fromRGB(0, 110, 0)
+	else
+		GUI.FreezeBtn.Text = "Freeze Trade 🥶: OFF"
+		GUI.FreezeBtn.BackgroundColor3 = Color3.fromRGB(110, 0, 0)
+	end
+end)
+
+GUI.InstantBtn.MouseButton1Click:Connect(function()
+	instantEnabled = not instantEnabled
+	if instantEnabled then
+		GUI.InstantBtn.Text = "Instant Accept 🔥: ON"
+		GUI.InstantBtn.BackgroundColor3 = Color3.fromRGB(0, 110, 0)
+	else
+		GUI.InstantBtn.Text = "Instant Accept 🔥: OFF"
+		GUI.InstantBtn.BackgroundColor3 = Color3.fromRGB(115, 255, 102)
+	end
+end)
+
+return GUI.ScreenGui, require
